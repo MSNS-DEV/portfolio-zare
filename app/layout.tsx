@@ -28,6 +28,11 @@ export const metadata: Metadata = {
   icons: {
     icon: '/favicon.ico',
   },
+  verification: {
+    other: {
+      'msvalidate.01': '82A9534DF3D0F0FD20332C0DB01BEAC0',
+    },
+  },
 }
 
 export const viewport: Viewport = {
