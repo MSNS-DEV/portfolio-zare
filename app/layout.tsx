@@ -22,11 +22,70 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Zarwish Bint-e-Ishaq | HR & Aviation Professional',
-  description: 'Creative visionary and dedicated business strategy maker. IOSH & OSHA QHSE Manager, Lecturer, Researcher',
-  generator: 'v0.app',
-  icons: {
-    icon: '/favicon.ico',
+  metadataBase: new URL('https://zarwish.pro'),
+  title: {
+    default: 'Zarwish Bint-e-Ishaq | HR & Aviation Professional | Smart Business Strategy',
+    template: '%s | Zarwish Bint-e-Ishaq',
+  },
+  description: 'Creative visionary, HR Manager, Aviation Specialist, IOSH & OSHA QHSE Manager, Lecturer, and Researcher based in Birmingham, UK.',
+  keywords: [
+    'Zarwish Bint-e-Ishaq',
+    'Zarwish Zare',
+    'HR Manager Birmingham',
+    'Aviation Management Specialist',
+    'IOSH QHSE Manager',
+    'OSHA Certified',
+    'Business Strategy Consultant',
+    'BTEC HR Lecturer',
+    'West Bromwich Collegiate Academy',
+    'Britannia Design & Print',
+    'Ulster University Aviation',
+    'University of Sialkot HR',
+    'PCAA Flight Operations',
+    'Qualitative Research NVivo',
+    'SPSS SmartPLS Research',
+    'Aviation Safety Audit',
+    'Human Resource Management UK',
+    'Aviation Industry Consultant',
+  ],
+  authors: [{ name: 'Zarwish Bint-e-Ishaq', url: 'https://zarwish.pro' }],
+  creator: 'Zarwish Bint-e-Ishaq',
+  publisher: 'Zarwish Bint-e-Ishaq',
+  alternates: {
+    canonical: 'https://zarwish.pro',
+  },
+  openGraph: {
+    title: 'Zarwish Bint-e-Ishaq | HR & Aviation Professional',
+    description: 'Creative visionary, HR Manager, Aviation Specialist, IOSH & OSHA QHSE Manager, Lecturer, and Researcher.',
+    url: 'https://zarwish.pro',
+    siteName: 'Zarwish Bint-e-Ishaq Portfolio',
+    images: [
+      {
+        url: '/IMG-20260719-WA0017.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Zarwish Bint-e-Ishaq',
+      },
+    ],
+    locale: 'en_GB',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Zarwish Bint-e-Ishaq | HR & Aviation Professional',
+    description: 'Creative visionary, HR Manager, Aviation Specialist, IOSH & OSHA QHSE Manager, Lecturer, and Researcher.',
+    images: ['/IMG-20260719-WA0017.jpg'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
   verification: {
     other: {
@@ -43,6 +102,65 @@ export const viewport: Viewport = {
   maximumScale: 5,
 }
 
+const jsonLdPerson = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Zarwish Bint-e-Ishaq',
+  alternateName: ['Zarwish Zare'],
+  jobTitle: 'HR Manager, Aviation Specialist, Lecturer & Researcher',
+  worksFor: [
+    {
+      '@type': 'Organization',
+      name: 'West Bromwich Collegiate Academy',
+    },
+    {
+      '@type': 'Organization',
+      name: 'Britannia Design & Print Ltd',
+    },
+  ],
+  alumniOf: [
+    {
+      '@type': 'EducationalOrganization',
+      name: 'Ulster University',
+    },
+    {
+      '@type': 'EducationalOrganization',
+      name: 'University of Sialkot',
+    },
+  ],
+  url: 'https://zarwish.pro',
+  email: 'mailto:zarwish.zare57@gmail.com',
+  telephone: '+447424662020',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Birmingham',
+    addressCountry: 'United Kingdom',
+  },
+  sameAs: [
+    'https://linkedin.com/in/zarwish-bint-e-ishaq-',
+  ],
+  knowsAbout: [
+    'Human Resource Management',
+    'Aviation Management',
+    'QHSE (IOSH & OSHA)',
+    'Business Strategy',
+    'Qualitative & Quantitative Research',
+    'Higher Education Teaching',
+  ],
+}
+
+const jsonLdWebsite = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Zarwish Bint-e-Ishaq Portfolio',
+  url: 'https://zarwish.pro',
+  description: 'Official portfolio of Zarwish Bint-e-Ishaq - HR Manager, Aviation Specialist, Lecturer, and Researcher.',
+  author: {
+    '@type': 'Person',
+    name: 'Zarwish Bint-e-Ishaq',
+  },
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -53,6 +171,16 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdPerson) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebsite) }}
+        />
+      </head>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
