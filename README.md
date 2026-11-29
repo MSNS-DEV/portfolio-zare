@@ -1,33 +1,24 @@
-# portfolio-zare
+# Zarwish Bint-e-Ishaq — Editorial Portfolio (`portfolio-zare`)
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+[![CI](https://github.com/MSNS-DEV/portfolio-zare/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/MSNS-DEV/portfolio-zare/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/MSNS-DEV/portfolio-zare?include_prereleases&style=flat-square)](https://github.com/MSNS-DEV/portfolio-zare/releases) [![Discussions](https://img.shields.io/github/discussions/MSNS-DEV/portfolio-zare?style=flat-square)](https://github.com/MSNS-DEV/portfolio-zare/discussions)
+[![Live Site](https://img.shields.io/badge/Live-portfolio--zare.vercel.app-0f172a?style=flat-square)](https://portfolio-zare.vercel.app)
 
-## Built with v0
+Modern editorial portfolio for **Zarwish Bint-e-Ishaq** (QHSE, HRM & Aviation — Birmingham, UK), crafted with **Next.js**, **Framer Motion**, **Tailwind CSS**, and **shadcn/ui** (`@base-ui/react`).
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+## 📸 Screenshot
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_AVIZgD9DPnrbDaDARUq4caUSfH3N)
+![Portfolio Zare Hero](docs/screenshots/home.png)
 
-## Getting Started
+## ✨ Sections & Highlights
 
-First, run the development server:
+- **Editorial Hero & Navigation**: Clean section anchors for Home, About, Experience, Skills, Achievements, Research, Network, and Contact.
+- **Motion & Telemetry**: Smooth scroll reveal (`react-intersection-observer` + `framer-motion`) and `@vercel/analytics`.
+
+## 🚀 Getting Started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+git clone https://github.com/MSNS-DEV/portfolio-zare.git
+cd portfolio-zare
+pnpm install
 pnpm dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-## Learn More
-
-To learn more, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
